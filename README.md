@@ -31,13 +31,14 @@ Durante los distintos sprints se realizaron pruebas sobre funcionalidades como:
 
 ## 🛠️ Herramientas utilizadas
 
-* **Selenium** — automatización de pruebas
-* **Cypress** — testing end-to-end
-* **Postman** — pruebas de APIs
 * **Google Sheets / Excel** — gestión de casos y resultados
 * **Trello** — gestión y seguimiento de tareas
 * **Lighthouse** — análisis de performance y accesibilidad
 * **Word / PowerPoint** — documentación y presentaciones
+
+## 🔭 Automatización propuesta
+
+Las pruebas se ejecutaron de forma manual. El equipo dejó documentado un plan para automatizar los flujos principales con **Cypress**, que no llegó a implementarse.
 
 ## 📊 QA Metrics
 
